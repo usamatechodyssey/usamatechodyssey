@@ -110,7 +110,7 @@ Python-based scraping and data-collection pipelines feeding product and market d
 
 ### 📫 Let's connect
 
-Open to **internship and junior engineering opportunities** where I can keep building, learn from experienced teams, and grow beyond self-taught practices.
+Open to **full stack developer opportunities** where I can keep building, learn from experienced teams, and grow beyond self-taught practices.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/usama-bhatti-a02836350/">LinkedIn</a> &nbsp;•&nbsp;
